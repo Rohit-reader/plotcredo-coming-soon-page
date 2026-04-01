@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Plotcredo - Coming Soon</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+:root{
+--primary-color:#2ecc71;
+--primary-hover:#27ae60;
+--secondary-color:#2c3e50;
+--accent-color:#e7f9ed;
+--text-primary:#333333;
+--text-secondary:#666666;
+--text-light:#999999;
+--text-white:#ffffff;
+--bg-body:#f8f9fa;
+--border-color:#e0e0e0;
+--shadow-lg:0 10px 30px rgba(0,0,0,0.2);
+}
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, sans-serif;
+}
+
+body{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+
+/* 🔥 PUT YOUR IMAGE NAME HERE */
+background:url('bg.jpg') no-repeat center/cover;
+
+position:relative;
+}
+
+/* Dark overlay */
+body::before{
+content:"";
+position:absolute;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.6);
+top:0;
+left:0;
+}
+
+/* Main card */
+.container{
+position:relative;
+background:rgba(255,255,255,0.95);
+padding:40px;
+border-radius:14px;
+box-shadow:var(--shadow-lg);
+text-align:center;
+max-width:600px;
+width:90%;
+z-index:1;
+}
+
+.logo{
+font-size:42px;
+font-weight:bold;
+color:var(--secondary-color);
+}
+
+.slogan{
+color:var(--primary-color);
+margin-top:8px;
+font-size:16px;
+}
+
+.badge{
+margin-top:15px;
+display:inline-block;
+padding:6px 14px;
+background:var(--accent-color);
+color:var(--primary-color);
+border-radius:20px;
+font-size:14px;
+}
+
+.tagline{
+margin-top:20px;
+color:var(--text-secondary);
+line-height:1.6;
+}
+
+.features{
+margin-top:25px;
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:10px;
+}
+
+.feature{
+background:#ffffff;
+border:1px solid var(--border-color);
+padding:8px 14px;
+border-radius:6px;
+font-size:14px;
+color:var(--text-secondary);
+}
+
+.whatsapp-btn{
+display:inline-block;
+margin-top:30px;
+padding:14px 28px;
+background:#25d366;
+color:white;
+border-radius:8px;
+text-decoration:none;
+font-weight:bold;
+transition:0.3s;
+}
+
+.whatsapp-btn:hover{
+background:#1ebe5d;
+}
+
+.footer{
+margin-top:20px;
+font-size:13px;
+color:var(--text-light);
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="logo">Plotcredo</div>
+<div class="slogan">Your Trusted Path to Property</div>
+
+<div class="badge">Get Ready! We are Launching Soon !!</div>
+
+<p class="tagline">
+Find verified plots, get legal clarity, and access the best loan options — all in one place.
+</p>
+
+<div class="features">
+<div class="feature">✔ Verified Properties</div>
+<div class="feature">✔ Loan Assistance</div>
+<div class="feature">✔ Legal Checks</div>
+<div class="feature">✔ Trusted Guidance</div>
+</div>
+
+<a class="whatsapp-btn" href="https://wa.me/919789353031">
+Chat with us on WhatsApp
+</a>
+
+<div class="footer">
+© 2026 Plotcredo. All rights reserved.
+</div>
+
+</div>
+
+</body>
+</html>
